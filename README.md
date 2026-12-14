@@ -39,7 +39,7 @@ On a touch screen, drag to steer or orbit and use the on-screen directional pad 
 
 | URL option | Effect |
 |---|---|
-| `hud=0` | Hides every piece of UI, including the GitHub star toast |
+| `hud=0` | Hides every piece of UI for clean fullscreen playback or recording |
 | `autoplay=1` | Starts the 50-second film immediately |
 | `cam=<name>` | Starts on a named shot: `hero`, `cliffs`, `village`, `waves`, `transition`, `bottle` |
 | `t=<seconds>` | Opens paused at an exact timestamp (`0..50`) |
